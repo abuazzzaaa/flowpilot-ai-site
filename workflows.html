@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workflow Patterns — FlowPilot AI</title>
+  <meta name="description" content="Practical examples of AI agent and workflow automation patterns FlowPilot AI can scope and build: lead-to-CRM, support triage, and internal operations. Pattern examples, not client case studies.">
+  <meta name="theme-color" content="#071426">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://flowspilot.space/workflows.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FlowPilot AI">
+  <meta property="og:title" content="Workflow Patterns — FlowPilot AI">
+  <meta property="og:description" content="Where intelligent workflows fit: lead-to-CRM, support triage, and internal operations — with human control built in.">
+  <meta property="og:url" content="https://flowspilot.space/workflows.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
+  <meta name="twitter:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
+  <meta name="twitter:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=0.4">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/main.js?v=0.4" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="FlowPilot AI — home"><img class="wordmark-mark" src="assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="workflows.html" aria-current="page">Workflows</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="contact.html">Discuss a workflow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <p class="eyebrow">Workflow patterns</p>
+          <h1>Where intelligent workflows fit.</h1>
+          <p class="lead">Practical examples of how work can move from trigger to outcome with AI agents, connected tools, and human judgment in the right places.</p>
+          <div class="page-hero-actions">
+            <a class="btn btn-primary" href="contact.html">
+              Discuss your workflow
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="services.html">See how we engage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container">
+        <div class="notice" data-reveal>
+          <p><strong>Pattern examples, not client case studies.</strong> The workflows below show how FlowPilot AI approaches common problems. Nothing here is a claim of a past client result. Working demonstrations will be published only once they are genuinely built and tested — and they will always be clearly labelled.</p>
+        </div>
+
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Common starting points</p>
+          <h2>Three patterns. One principle: keep a person in control.</h2>
+          <p class="lead">Each pattern starts with a real trigger, gives the agent a defined job, connects to the systems involved, and decides explicitly when a human must step in.</p>
+        </div>
+
+        <div class="pattern-stack">
+          <article class="pattern-card" data-reveal>
+            <div class="pattern-head">
+              <span class="pattern-tag">Pattern 01 · Sales</span>
+              <div class="pattern-flow" aria-label="Enquiry to review">
+                <span>Enquiry</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Qualify</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Enrich</span><span class="arrow" aria-hidden="true">→</span>
+                <span>CRM</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Draft reply</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Human review</span>
+              </div>
+            </div>
+            <h2>Inbound lead-to-CRM agent</h2>
+            <p class="pattern-summary">A new enquiry arrives and needs a fast, consistent response. The agent qualifies and enriches the lead, updates the CRM, and prepares a reply — while high-value or ambiguous enquiries wait for a person.</p>
+            <div class="pattern-grid">
+              <div class="pattern-block">
+                <h3>The trigger</h3>
+                <p>A new enquiry arrives by form, email, or message and lands in a shared intake queue.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>What the agent does</h3>
+                <p>Checks fit and urgency, adds useful context from approved sources, updates the CRM record, and drafts a response in your team's tone.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>Where a person steps in</h3>
+                <p>High-value, ambiguous, or policy-sensitive leads pause for review before any external reply is sent.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="pattern-card" data-reveal>
+            <div class="pattern-head">
+              <span class="pattern-tag">Pattern 02 · Customer support</span>
+              <div class="pattern-flow" aria-label="Ticket to route">
+                <span>Ticket</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Classify</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Retrieve</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Draft</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Route</span>
+              </div>
+            </div>
+            <h2>Support triage &amp; reply agent</h2>
+            <p class="pattern-summary">Incoming tickets need to reach the right queue quickly, with a useful first response and context attached. The agent does the sorting and drafting; people handle judgment, exceptions, and relationships.</p>
+            <div class="pattern-grid">
+              <div class="pattern-block">
+                <h3>The trigger</h3>
+                <p>A customer message arrives in the support inbox or help desk.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>What the agent does</h3>
+                <p>Identifies topic, urgency, and sentiment; retrieves approved knowledge; drafts a response; tags the ticket; and routes it to the right queue.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>Where a person steps in</h3>
+                <p>Anything sensitive, low-confidence, or outside the approved knowledge base escalates to a human with the context attached.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="pattern-card" data-reveal>
+            <div class="pattern-head">
+              <span class="pattern-tag">Pattern 03 · Operations</span>
+              <div class="pattern-flow" aria-label="Question to action">
+                <span>Question</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Approved sources</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Answer</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Approval</span><span class="arrow" aria-hidden="true">→</span>
+                <span>Action</span>
+              </div>
+            </div>
+            <h2>Internal operations assistant</h2>
+            <p class="pattern-summary">Teams lose time searching for process answers and repeating routine requests. An internal assistant can answer from approved documents and prepare simple actions — with permissions and approval kept tight.</p>
+            <div class="pattern-grid">
+              <div class="pattern-block">
+                <h3>The trigger</h3>
+                <p>A team member asks a process or policy question, or starts a routine request.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>What the agent does</h3>
+                <p>Answers from approved sources with references, then prepares routine actions such as access requests, handoffs, or ticket creation.</p>
+              </div>
+              <div class="pattern-block">
+                <h3>Where a person steps in</h3>
+                <p>No changes to systems, permissions, or records happen without an authorised approver and a logged decision.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Proof standards</p>
+          <h2>What we publish — and when.</h2>
+          <p class="lead">Trust is built by being precise about what exists. Here is the standard we hold ourselves to before anything appears as proof on this site.</p>
+        </div>
+
+        <div class="proof-grid">
+          <article class="proof-item" data-reveal>
+            <span class="trust-num">01 — BUILT BEFORE SHOWN</span>
+            <h3>It has to work first.</h3>
+            <p>A demonstration appears here only after the workflow runs end to end with synthetic or sandbox data. No slideware dressed up as a product.</p>
+          </article>
+          <article class="proof-item" data-reveal style="--reveal-delay: 90ms">
+            <span class="trust-num">02 — LABELLED HONESTLY</span>
+            <h3>A demo is called a demo.</h3>
+            <p>Every demonstration is clearly marked as a demonstration. It is never presented as a client engagement, and synthetic test results are never called client results.</p>
+          </article>
+          <article class="proof-item" data-reveal style="--reveal-delay: 180ms">
+            <span class="trust-num">03 — PERMISSION AND VERIFICATION</span>
+            <h3>Client outcomes need both.</h3>
+            <p>Client work is published only when the numbers are verified against an agreed baseline, the context is fair, and written approval is in place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div>
+            <h2>See a pattern that looks like your business?</h2>
+            <p>Tell us how the process works today. We will help you judge whether it is a good fit for a Flow Audit or Flow Sprint — and what a sensible first version would include.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html">
+              Discuss a workflow
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="mailto:info@flowspilot.space">Email us directly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="wordmark" href="index.html" aria-label="FlowPilot AI — home"><img class="wordmark-mark" src="assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
+          <p>Intelligence in Every Workflow. We design and build AI agents and connected automations around the way your business already works.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="workflows.html">Workflow patterns</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Services</h2>
+          <ul>
+            <li><a href="services.html#flow-audit">Flow Audit</a></li>
+            <li><a href="services.html#flow-sprint">Flow Sprint</a></li>
+            <li><a href="services.html#flow-care">Flow Care &amp; Optimise</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--contact">
+          <h2>Contact</h2>
+          <a class="footer-mail" href="mailto:info@flowspilot.space">info@flowspilot.space</a>
+          <p>FlowPilot AI · flowspilot.space</p>
+          <p>For workflow questions, project enquiries, and thoughtful introductions.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> FlowPilot AI. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
