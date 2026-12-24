@@ -3,9 +3,57 @@
   "use strict";
 
   var doc = document;
+  var isArabic = (doc.documentElement.lang || "").toLowerCase().indexOf("ar") === 0;
+  var copy = isArabic
+    ? {
+        openMenu: "افتح القائمة",
+        closeMenu: "أغلق القائمة",
+        formError: "يرجى مراجعة الحقول المحددة قبل المتابعة.",
+        formSuccess: "يتم الآن فتح تطبيق البريد لديك مع مسودة الاستفسار. راجعها واضغط «إرسال» — لم يُرسَل شيء بعد.",
+        formOpening: "جارٍ فتح تطبيق البريد…",
+        subject: "استفسار حول تدقيق سير العمل",
+        greeting: "مرحبًا FlowPilot AI،",
+        intro: "أود مناقشة تدقيق سير العمل.",
+        nameLabel: "الاسم: ",
+        emailLabel: "بريد العمل الإلكتروني: ",
+        companyLabel: "الشركة: ",
+        processLabel: "العملية التي تستغرق وقتًا طويلًا:",
+        toolsLabel: "الأدوات المستخدمة: ",
+        thanks: "شكرًا،"
+      }
+    : {
+        openMenu: "Open menu",
+        closeMenu: "Close menu",
+        formError: "Please check the highlighted fields before continuing.",
+        formSuccess: "Opening your email app with the enquiry prepared. Review it and press Send — nothing has been sent yet.",
+        formOpening: "Opening email app…",
+        subject: "Workflow Audit enquiry",
+        greeting: "Hi FlowPilot AI,",
+        intro: "I'd like to discuss a workflow audit.",
+        nameLabel: "Name: ",
+        emailLabel: "Work email: ",
+        companyLabel: "Company: ",
+        processLabel: "Process that takes too much time:",
+        toolsLabel: "Tools involved: ",
+        thanks: "Thanks,"
+      };
+
   var header = doc.querySelector(".site-header");
   var navToggle = doc.querySelector(".nav-toggle");
   var nav = doc.getElementById("site-nav");
+
+  /* Remember an explicit language choice so auto-routing on English pages respects it. */
+  Array.prototype.forEach.call(doc.querySelectorAll("a.lang-switch[data-lang]"), function (link) {
+    function rememberChoice() {
+      try {
+        window.localStorage.setItem("fp-lang", link.getAttribute("data-lang"));
+      } catch (e) {
+        /* Storage can be unavailable in private modes; the switch still works. */
+      }
+    }
+    link.addEventListener("click", rememberChoice);
+    link.addEventListener("auxclick", rememberChoice);
+  });
 
   /* Header state on scroll */
   function updateHeader() {
@@ -21,7 +69,7 @@
     header.classList.remove("nav-open");
     doc.body.classList.remove("nav-open");
     navToggle.setAttribute("aria-expanded", "false");
-    navToggle.setAttribute("aria-label", "Open menu");
+    navToggle.setAttribute("aria-label", copy.openMenu);
   }
 
   function openNav() {
@@ -29,7 +77,7 @@
     header.classList.add("nav-open");
     doc.body.classList.add("nav-open");
     navToggle.setAttribute("aria-expanded", "true");
-    navToggle.setAttribute("aria-label", "Close menu");
+    navToggle.setAttribute("aria-label", copy.closeMenu);
   }
 
   if (navToggle && header && nav) {
@@ -93,7 +141,7 @@
 
     function showFormError() {
       if (!statusEl) return;
-      statusEl.textContent = "Please check the highlighted fields before continuing.";
+      statusEl.textContent = copy.formError;
       statusEl.className = "form-status is-error";
     }
 
@@ -127,22 +175,22 @@
       var process = String(data.get("process") || "").trim();
       var tools = String(data.get("tools") || "").trim();
 
-      var subject = "Workflow Audit enquiry" + (company ? " — " + company : "");
+      var subject = copy.subject + (company ? " — " + company : "");
       var bodyLines = [
-        "Hi FlowPilot AI,",
+        copy.greeting,
         "",
-        "I'd like to discuss a workflow audit.",
+        copy.intro,
         "",
-        "Name: " + name,
-        "Work email: " + email,
-        company ? "Company: " + company : null,
+        copy.nameLabel + name,
+        copy.emailLabel + email,
+        company ? copy.companyLabel + company : null,
         "",
-        "Process that takes too much time:",
+        copy.processLabel,
         process,
         "",
-        tools ? "Tools involved: " + tools : null,
+        tools ? copy.toolsLabel + tools : null,
         "",
-        "Thanks,",
+        copy.thanks,
         name
       ].filter(function (line) {
         return line !== null;
@@ -150,20 +198,20 @@
 
       var mailto =
         "mailto:" +
-        (form.getAttribute("data-email") || "info@flowspilot.space") +
+        (form.getAttribute("data-email") || "info@flowpilot.space") +
         "?subject=" +
         encodeURIComponent(subject) +
         "&body=" +
         encodeURIComponent(bodyLines.join("\n"));
 
       if (statusEl) {
-        statusEl.textContent = "Opening your email app with the enquiry prepared. Review it and press Send — nothing has been sent yet.";
+        statusEl.textContent = copy.formSuccess;
         statusEl.className = "form-status is-success";
       }
 
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = "Opening email app…";
+        submitBtn.textContent = copy.formOpening;
         window.setTimeout(function () {
           submitBtn.disabled = false;
           submitBtn.innerHTML = submitLabel;
