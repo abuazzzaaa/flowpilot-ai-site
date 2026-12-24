@@ -1,31 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://flowspilot.space/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/"/>
   </url>
   <url>
     <loc>https://flowspilot.space/services.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/services.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/services.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/services.html"/>
   </url>
   <url>
     <loc>https://flowspilot.space/workflows.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/workflows.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/workflows.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/workflows.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/workflows.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/workflows.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/workflows.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/workflows.html"/>
   </url>
   <url>
     <loc>https://flowspilot.space/about.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/about.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/about.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/about.html"/>
   </url>
   <url>
     <loc>https://flowspilot.space/contact.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/contact.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/contact.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/contact.html"/>
   </url>
   <url>
     <loc>https://flowspilot.space/privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/privacy.html"/>
   </url>
   <url>
     <loc>https://flowspilot.space/terms.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/terms.html"/>
+  </url>
+  <url>
+    <loc>https://flowspilot.space/ar/terms.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flowspilot.space/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://flowspilot.space/terms.html"/>
   </url>
 </urlset>

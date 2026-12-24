@@ -9,7 +9,12 @@
   <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="canonical" href="https://flowspilot.space/">
+  <link rel="alternate" hreflang="en" href="https://flowspilot.space/">
+  <link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://flowspilot.space/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
   <meta property="og:site_name" content="FlowPilot AI">
   <meta property="og:title" content="FlowPilot AI — Intelligence in Every Workflow">
   <meta property="og:description" content="AI agents and workflow automation, built around how your business actually runs.">
@@ -22,9 +27,21 @@
   <meta name="twitter:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
   <meta name="twitter:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
   <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/styles.css?v=0.4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=0.5">
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("fp-lang");
+        var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+        if (pref === "ar" || (!pref && /^ar\b/i.test(lang))) {
+          var page = location.pathname.split("/").pop();
+          location.replace("ar/" + (page && page !== "index.html" ? page : "") + location.search + location.hash);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script>document.documentElement.classList.add("js");</script>
-  <script src="assets/js/main.js?v=0.4" defer></script>
+  <script src="assets/js/main.js?v=0.5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,6 +57,7 @@
         <a href="services.html">Services</a>
         <a href="workflows.html">Workflows</a>
         <a href="about.html">About</a>
+        <a class="lang-switch" href="ar/" hreflang="ar" lang="ar" data-lang="ar" aria-label="Switch to Arabic">العربية</a>
         <a class="nav-cta" href="contact.html">Discuss a workflow</a>
       </nav>
     </div>

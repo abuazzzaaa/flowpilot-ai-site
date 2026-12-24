@@ -9,16 +9,40 @@
   <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="canonical" href="https://flowspilot.space/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://flowspilot.space/privacy.html">
+  <link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://flowspilot.space/privacy.html">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
   <meta property="og:site_name" content="FlowPilot AI">
   <meta property="og:title" content="Privacy Notice — FlowPilot AI">
   <meta property="og:description" content="A plain-language summary of what happens to information when you visit this website or contact FlowPilot AI.">
   <meta property="og:url" content="https://flowspilot.space/privacy.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
+  <meta name="twitter:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
+  <meta name="twitter:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
   <meta name="robots" content="index,follow">
   <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/styles.css?v=0.4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=0.5">
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("fp-lang");
+        var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+        if (pref === "ar" || (!pref && /^ar\b/i.test(lang))) {
+          var page = location.pathname.split("/").pop();
+          location.replace("ar/" + (page && page !== "index.html" ? page : "") + location.search + location.hash);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script>document.documentElement.classList.add("js");</script>
-  <script src="assets/js/main.js?v=0.4" defer></script>
+  <script src="assets/js/main.js?v=0.5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,6 +58,7 @@
         <a href="services.html">Services</a>
         <a href="workflows.html">Workflows</a>
         <a href="about.html">About</a>
+        <a class="lang-switch" href="ar/privacy.html" hreflang="ar" lang="ar" data-lang="ar" aria-label="Switch to Arabic">العربية</a>
         <a class="nav-cta" href="contact.html">Discuss a workflow</a>
       </nav>
     </div>
@@ -53,7 +78,7 @@
     <section class="section section--white">
       <div class="container">
         <div class="legal">
-          <p class="legal-updated">Last updated: 23 December 2026</p>
+          <p class="legal-updated">Last updated: 24 December 2026</p>
 
           <h2>Who we are</h2>
           <p>This website is operated by FlowPilot AI (“FlowPilot AI”, “we”, “us”, “our”). For privacy questions or requests, contact <a href="mailto:info@flowspilot.space">info@flowspilot.space</a>.</p>
@@ -67,6 +92,9 @@
 
           <h3>What this site does not do</h3>
           <p>This website does not currently use cookies, analytics tools, advertising pixels, or tracking scripts. The contact form does not transmit or store your answers on a server; it opens a prepared draft in your own email app so you can review it before sending. If we add tools that change this, we will update this notice first.</p>
+
+          <h3>Language preference</h3>
+          <p>If you switch languages, or arrive with an Arabic browser language, the site may remember your choice in your browser's local storage and open the Arabic or English version for you. This preference stays in your browser and is not used for analytics or advertising.</p>
 
           <h2>How we use information</h2>
           <ul>
