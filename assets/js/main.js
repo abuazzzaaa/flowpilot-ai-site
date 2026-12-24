@@ -198,7 +198,7 @@
 
       var mailto =
         "mailto:" +
-        (form.getAttribute("data-email") || "info@flowpilot.space") +
+        (form.getAttribute("data-email") || "info@flowspilot.space") +
         "?subject=" +
         encodeURIComponent(subject) +
         "&body=" +
