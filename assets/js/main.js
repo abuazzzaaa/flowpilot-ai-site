@@ -1,4 +1,4 @@
-/* FlowPilot AI — site interactions (no dependencies) */
+/* Flowspilot — site interactions (no dependencies) */
 (function () {
   "use strict";
 
@@ -12,7 +12,7 @@
         formSuccess: "يتم الآن فتح تطبيق البريد لديك مع مسودة الاستفسار. راجعها واضغط «إرسال» — لم يُرسَل شيء بعد.",
         formOpening: "جارٍ فتح تطبيق البريد…",
         subject: "استفسار حول تدقيق سير العمل",
-        greeting: "مرحبًا FlowPilot AI،",
+        greeting: "مرحبًا Flowspilot،",
         intro: "أود مناقشة تدقيق سير العمل.",
         nameLabel: "الاسم: ",
         emailLabel: "بريد العمل الإلكتروني: ",
@@ -28,7 +28,7 @@
         formSuccess: "Opening your email app with the enquiry prepared. Review it and press Send — nothing has been sent yet.",
         formOpening: "Opening email app…",
         subject: "Workflow Audit enquiry",
-        greeting: "Hi FlowPilot AI,",
+        greeting: "Hi Flowspilot,",
         intro: "I'd like to discuss a workflow audit.",
         nameLabel: "Name: ",
         emailLabel: "Work email: ",
