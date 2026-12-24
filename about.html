@@ -1,53 +1,64 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>من نحن — FlowPilot AI</title>
-  <meta name="description" content="FlowPilot AI وكالة متخصصة في وكلاء الذكاء الاصطناعي وأتمتة سير العمل. نبدأ من العمل لا من التقنية — ونبني أنظمة ذكية بنطاق واضح وتحكّم بشري.">
+  <title>About — FlowPilot AI</title>
+  <meta name="description" content="FlowPilot AI is an AI agents and workflow automation agency. We start with the work, not the technology — and build intelligent systems with clear scope and human control.">
   <meta name="theme-color" content="#071426">
-  <link rel="icon" href="../assets/img/favicon.png" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="canonical" href="https://flowspilot.space/ar/about.html">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://flowspilot.space/about.html">
   <link rel="alternate" hreflang="en" href="https://flowspilot.space/about.html">
   <link rel="alternate" hreflang="ar" href="https://flowspilot.space/ar/about.html">
   <link rel="alternate" hreflang="x-default" href="https://flowspilot.space/about.html">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ar_AR">
-  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
   <meta property="og:site_name" content="FlowPilot AI">
-  <meta property="og:title" content="من نحن — FlowPilot AI">
-  <meta property="og:description" content="نبدأ من العمل، لا من التقنية. تصمّم FlowPilot AI وكلاء ذكاء اصطناعي ومسارات عمل مترابطة تبقى معها القيادة بيد الإنسان.">
-  <meta property="og:url" content="https://flowspilot.space/ar/about.html">
+  <meta property="og:title" content="About — FlowPilot AI">
+  <meta property="og:description" content="We start with the work, not the technology. FlowPilot AI designs AI agents and connected workflows with people in control.">
+  <meta property="og:url" content="https://flowspilot.space/about.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="FlowPilot AI — الذكاء في كل سير عمل.">
+  <meta property="og:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
   <meta name="twitter:image" content="https://flowspilot.space/assets/img/flowpilot-banner.png">
-  <meta name="twitter:image:alt" content="FlowPilot AI — الذكاء في كل سير عمل.">
-  <link rel="stylesheet" href="../assets/css/fonts.css">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=0.5">
-  <link rel="stylesheet" href="../assets/css/rtl.css?v=0.1">
+  <meta name="twitter:image:alt" content="FlowPilot AI — Intelligence in Every Workflow.">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=0.5">
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("fp-lang");
+        var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+        if (pref === "ar" || (!pref && /^ar\b/i.test(lang))) {
+          var page = location.pathname.split("/").pop();
+          location.replace("ar/" + (page && page !== "index.html" ? page : "") + location.search + location.hash);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script>document.documentElement.classList.add("js");</script>
-  <script src="../assets/js/main.js?v=0.5" defer></script>
+  <script src="assets/js/main.js?v=0.5" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="index.html" aria-label="FlowPilot AI — الصفحة الرئيسية"><img class="wordmark-mark" src="../assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
-      <button class="nav-toggle" type="button" aria-label="افتح القائمة" aria-expanded="false" aria-controls="site-nav">
+      <a class="wordmark" href="index.html" aria-label="FlowPilot AI — home"><img class="wordmark-mark" src="assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
         <span></span>
         <span></span>
       </button>
-      <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
-        <a href="services.html">الخدمات</a>
-        <a href="workflows.html">سير العمل</a>
-        <a href="about.html" aria-current="page">من نحن</a>
-        <a class="lang-switch" href="../about.html" hreflang="en" lang="en" data-lang="en" aria-label="Switch to English">English</a>
-        <a class="nav-cta" href="contact.html">لنتحدث عن سير عملك</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="workflows.html">Workflows</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="lang-switch" href="ar/about.html" hreflang="ar" lang="ar" data-lang="ar" aria-label="Switch to Arabic">العربية</a>
+        <a class="nav-cta" href="contact.html">Discuss a workflow</a>
       </nav>
     </div>
   </header>
@@ -56,15 +67,15 @@
     <section class="page-hero">
       <div class="container">
         <div class="page-hero-inner">
-          <p class="eyebrow">عن FlowPilot AI</p>
-          <h1>ذكاء اصطناعي له مهمة واضحة.</h1>
-          <p class="lead">FlowPilot AI وكالة متخصصة في وكلاء الذكاء الاصطناعي وأتمتة سير العمل. نساعد الشركات على جعل الأنظمة الذكية جزءًا من عملياتها اليومية — بعناية وواقعية، ومع بقاء القيادة بيد الإنسان.</p>
+          <p class="eyebrow">About FlowPilot AI</p>
+          <h1>AI with a clear job to do.</h1>
+          <p class="lead">FlowPilot AI is an AI agents and workflow automation agency. We help businesses make intelligent systems part of everyday operations — carefully, concretely, and with people in control.</p>
           <div class="page-hero-actions">
             <a class="btn btn-primary" href="contact.html">
-              ابدأ محادثة
+              Start a conversation
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="services.html">استكشف الخدمات</a>
+            <a class="btn btn-ghost" href="services.html">Explore services</a>
           </div>
         </div>
       </div>
@@ -74,15 +85,15 @@
       <div class="container">
         <div class="about-intro">
           <div data-reveal>
-            <p class="eyebrow">لماذا FlowPilot AI</p>
-            <h2>نبدأ من العمل، لا من التقنية.</h2>
+            <p class="eyebrow">Why FlowPilot AI</p>
+            <h2>We start with the work, not the technology.</h2>
           </div>
           <div class="about-copy" data-reveal="right">
-            <p>الذكاء الاصطناعي مفيد عندما يجعل عملية حقيقية تعمل على نحو أفضل. لا عندما يصبح لوحة معلومات إضافية يتعيّن عليك متابعتها.</p>
-            <p>اسمنا يقول ذلك بوضوح. <strong>Flow</strong> هي الطريقة التي ينبغي أن يتحرك بها العمل — عبر الفرق والأدوات والتسليمات، بلا انتظار غير ضروري أو إعادة عمل. أما <strong>Pilot</strong> فهي الطريقة التي ينبغي أن يتصرّف بها الذكاء الاصطناعي: يساعد في الاتجاه والتنفيذ بينما يبقى الإنسان مسؤولًا عن الوجهة.</p>
-            <p>تصمّم FlowPilot AI حول الطريقة التي تعمل بها الشركة بالفعل. نرسم خريطة التدفق، ونبني وكلاء وأتمتة يستحقون مكانهم، ونربطهم بالأنظمة القائمة، ونسلّم شيئًا يستطيع فريقك فهمه وامتلاكه.</p>
-            <p>نبني هذه الوكالة لتكون متميّزة وعالمية المستوى. وبالنسبة لنا، هذا المعيار عملي: نطاق واضح، وتنفيذ دقيق، وإثبات صادق، واحترام للأشخاص الذين يتغيّر عملهم.</p>
-            <blockquote class="about-quote">«الذكاء في كل سير عمل.»</blockquote>
+            <p>AI is useful when it makes a real process work better. Not when it becomes another dashboard to check.</p>
+            <p>Our name says it plainly. <strong>Flow</strong> is how work should move — across teams, tools, and hand-offs without unnecessary waiting or rework. <strong>Pilot</strong> is how AI should behave: helping with direction and execution while a person stays accountable for the destination.</p>
+            <p>FlowPilot AI designs around the way a business already works. We map the flow, build agents and automations that earn their place, connect them to existing systems, and hand over something your team can understand and own.</p>
+            <p>We are building this as a premium, international agency. To us, that standard is practical: clear scope, careful implementation, honest proof, and respect for the people whose work is being changed.</p>
+            <blockquote class="about-quote">“Intelligence in Every Workflow.”</blockquote>
           </div>
         </div>
       </div>
@@ -91,31 +102,31 @@
     <section class="section section--light">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow">ما نؤمن به</p>
-          <h2>أربعة مبادئ لا نتخلى عنها.</h2>
-          <p class="lead">التقنية تتغيّر بسرعة. أما هذه المعايير فلا ينبغي أن تتغيّر. إنها تشكّل ما نوصي به، وما نبنيه، وما نرفض أن نَعِد به.</p>
+          <p class="eyebrow">What we believe</p>
+          <h2>Four principles we do not automate away.</h2>
+          <p class="lead">Technology changes quickly. These standards should not. They shape what we recommend, what we build, and what we decline to promise.</p>
         </div>
 
         <div class="principles-grid">
           <article class="principle-card" data-reveal>
             <span class="step-num">01</span>
-            <h3>النتيجة قبل التقنية</h3>
-            <p>نبدأ من عنق الزجاجة والنتيجة التجارية. وإذا كانت قاعدة أبسط أو عملية أوضح كفيلة بحل المشكلة، قلنا ذلك.</p>
+            <h3>Outcome before technology</h3>
+            <p>We begin with the bottleneck and the business result. If a simpler rule or a clearer process solves it, we say so.</p>
           </article>
           <article class="principle-card" data-reveal style="--reveal-delay: 80ms">
             <span class="step-num">02</span>
-            <h3>الوضوح قبل الضجيج</h3>
-            <p>لغة واضحة، ومنطق مرئي، وتوقعات واقعية. لا وعود باستقلالية لا نستطيع الوقوف خلفها.</p>
+            <h3>Clarity over hype</h3>
+            <p>Plain language, visible logic, and realistic expectations. No promises of autonomy we cannot stand behind.</p>
           </article>
           <article class="principle-card" data-reveal style="--reveal-delay: 160ms">
             <span class="step-num">03</span>
-            <h3>تحكّم بشري بحكم التصميم</h3>
-            <p>الموافقة والتصعيد وسجلات التدقيق جزء من سير العمل — لا إضافات تُلحق بعد وقوع مشكلة.</p>
+            <h3>Human control by design</h3>
+            <p>Approval, escalation, and audit trails belong in the workflow — not added after something goes wrong.</p>
           </article>
           <article class="principle-card" data-reveal style="--reveal-delay: 240ms">
             <span class="step-num">04</span>
-            <h3>الإثبات قبل الصفات</h3>
-            <p>نعرض ما بُني واختُبر فعلًا. ولا نستعير مصداقية من شعارات أو أرقام لم نكسبها.</p>
+            <h3>Proof over adjectives</h3>
+            <p>We show what has been built and tested. We do not borrow credibility from logos or numbers we have not earned.</p>
           </article>
         </div>
       </div>
@@ -124,14 +135,14 @@
     <section class="section section--black">
       <div class="container trust-grid">
         <div class="trust-copy" data-reveal>
-          <p class="eyebrow">من أين نبدأ</p>
-          <h2>في البداية عمدًا. ودقيقون من اليوم الأول.</h2>
+          <p class="eyebrow">Where we are starting</p>
+          <h2>Early by design. Careful from day one.</h2>
         </div>
         <div data-reveal="right">
-          <p class="lead">تقف FlowPilot AI في بداية قصتها. وهذا يعني أمرين: وصولًا مباشرًا إلى الأشخاص الذين يقومون بالعمل، وسببًا لإثبات جدارتنا في كل مشاركة.</p>
-          <p class="lead lead--spaced">لن ننشر عروضًا توضيحية عاملة، ولا نتائج عملاء، ولا خلفيات الفريق، إلا عندما تصبح حقيقية وموثّقة. وإلى أن يحين ذلك، يبقى هذا الموقع صادقًا بشأن ما هو موجود — وما ليس موجودًا.</p>
+          <p class="lead">FlowPilot AI is at the start of its story. That means two things: direct access to the people doing the work, and a reason to prove ourselves on every engagement.</p>
+          <p class="lead lead--spaced">We will publish working demonstrations, client outcomes, and team background only as they become real and verified. Until then, this site stays honest about what exists — and what does not.</p>
           <div class="trust-note">
-            <p>معيارنا الأول بسيط: هل نرتاح لشرح كيفية عمل هذا النظام بالضبط للأشخاص المتأثرين به؟ إن لم نكن مرتاحين، فالنظام ليس جاهزًا.</p>
+            <p>Our first standard is simple: would we be comfortable explaining exactly how this system works to the people affected by it? If not, it is not ready.</p>
           </div>
         </div>
       </div>
@@ -141,15 +152,15 @@
       <div class="container">
         <div class="cta-panel" data-reveal>
           <div>
-            <h2>هل لديك سير عمل يستحق أن يعمل على نحو أفضل؟</h2>
-            <p>أخبرنا بما يحدث اليوم وأين يتعطّل. سنردّ بخطوة تالية مدروسة — لا بنصّ مبيعات.</p>
+            <h2>Have a workflow that should work better?</h2>
+            <p>Tell us what happens today and where it breaks down. We will reply with a considered next step — not a sales script.</p>
           </div>
           <div class="cta-actions">
             <a class="btn btn-primary" href="contact.html">
-              لنتحدث عن سير عملك
+              Discuss a workflow
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="mailto:info@flowspilot.space">راسلنا مباشرةً</a>
+            <a class="btn btn-ghost" href="mailto:info@flowspilot.space">Email us directly</a>
           </div>
         </div>
       </div>
@@ -160,36 +171,36 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="wordmark" href="index.html" aria-label="FlowPilot AI — الصفحة الرئيسية"><img class="wordmark-mark" src="../assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
-          <p>الذكاء في كل سير عمل. نصمّم ونبني وكلاء ذكاء اصطناعي وأتمتة مترابطة حول الطريقة التي يعمل بها عملك بالفعل.</p>
+          <a class="wordmark" href="index.html" aria-label="FlowPilot AI — home"><img class="wordmark-mark" src="assets/img/flowpilot-symbol-white.png" alt="" width="640" height="640"><span class="wordmark-text">FlowPilot <span>AI</span></span></a>
+          <p>Intelligence in Every Workflow. We design and build AI agents and connected automations around the way your business already works.</p>
         </div>
         <div class="footer-col">
-          <h2>استكشف</h2>
+          <h2>Explore</h2>
           <ul>
-            <li><a href="services.html">الخدمات</a></li>
-            <li><a href="workflows.html">أنماط سير العمل</a></li>
-            <li><a href="about.html">من نحن</a></li>
-            <li><a href="contact.html">تواصل معنا</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="workflows.html">Workflow patterns</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h2>الخدمات</h2>
+          <h2>Services</h2>
           <ul>
-            <li><a href="services.html#flow-audit">تدقيق التدفق</a></li>
-            <li><a href="services.html#flow-sprint">تسريع التدفق</a></li>
-            <li><a href="services.html#flow-care">رعاية التدفق وتحسينه</a></li>
+            <li><a href="services.html#flow-audit">Flow Audit</a></li>
+            <li><a href="services.html#flow-sprint">Flow Sprint</a></li>
+            <li><a href="services.html#flow-care">Flow Care &amp; Optimise</a></li>
           </ul>
         </div>
         <div class="footer-col footer-col--contact">
-          <h2>تواصل معنا</h2>
-          <a class="footer-mail" href="mailto:info@flowspilot.space" dir="ltr">info@flowspilot.space</a>
+          <h2>Contact</h2>
+          <a class="footer-mail" href="mailto:info@flowspilot.space">info@flowspilot.space</a>
           <p>FlowPilot AI · flowspilot.space</p>
-          <p>لأسئلة سير العمل، واستفسارات المشاريع، والتواصل المهني الهادف.</p>
+          <p>For workflow questions, project enquiries, and thoughtful introductions.</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> FlowPilot AI. جميع الحقوق محفوظة.</p>
-        <p><a href="privacy.html">الخصوصية</a> · <a href="terms.html">الشروط</a></p>
+        <p>© <span data-year>2026</span> FlowPilot AI. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       </div>
     </div>
   </footer>
