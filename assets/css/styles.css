@@ -1,5 +1,5 @@
 /* ==========================================================================
-   FlowPilot AI — Website stylesheet v0.3
+   FlowPilot AI — Website stylesheet v0.5
    Palette: deep navy #071426 · black #080A0F · white #FFFFFF · electric blue #168BFF
    ========================================================================== */
 
@@ -133,7 +133,7 @@ button {
 .skip-link {
   position: fixed;
   top: 0.75rem;
-  left: 0.75rem;
+  inset-inline-start: 0.75rem;
   z-index: 1000;
   padding: 0.8rem 1.1rem;
   border-radius: 8px;
@@ -228,6 +228,18 @@ button {
 
 .link-arrow:hover::after {
   transform: translateX(4px);
+}
+
+/* Arabic subtitle for English service names (used on Arabic pages) */
+.offer-name-ar {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--eyebrow);
+  font-family: var(--font-body);
+  font-size: 0.56em;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.4;
 }
 
 /* ---------- Buttons ---------- */
@@ -339,6 +351,7 @@ button {
   flex: 0 0 auto;
   align-items: center;
   gap: 0.62rem;
+  direction: ltr;
   color: #fff;
   font-family: var(--font-display);
   font-size: 1.34rem;
@@ -360,7 +373,7 @@ button {
 }
 
 .wordmark-text > span {
-  margin-left: 0.14em;
+  margin-inline-start: 0.14em;
   color: var(--blue);
   font-weight: 700;
 }
@@ -371,7 +384,7 @@ button {
   gap: 0.35rem;
 }
 
-.site-nav a:not(.nav-cta) {
+.site-nav a:not(.nav-cta):not(.lang-switch) {
   position: relative;
   padding: 0.6rem 0.85rem;
   border-radius: 8px;
@@ -381,7 +394,7 @@ button {
   transition: color 0.2s var(--ease);
 }
 
-.site-nav a:not(.nav-cta):hover,
+.site-nav a:not(.nav-cta):not(.lang-switch):hover,
 .site-nav a[aria-current="page"] {
   color: #fff;
 }
@@ -389,19 +402,39 @@ button {
 .site-nav a[aria-current="page"]::after {
   content: "";
   position: absolute;
-  left: 0.85rem;
-  right: 0.85rem;
+  inset-inline: 0.85rem;
   bottom: 0.22rem;
   height: 2px;
   border-radius: 2px;
   background: var(--blue);
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.78rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
+}
+
+.lang-switch:hover {
+  border-color: rgba(22, 139, 255, 0.65);
+  background: rgba(22, 139, 255, 0.08);
+  color: #fff;
+}
+
 .nav-cta {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  margin-left: 0.65rem;
+  margin-inline-start: 0.65rem;
   padding: 0.72rem 1rem;
   border-radius: 9px;
   background: var(--blue);
@@ -409,6 +442,7 @@ button {
   font-size: 0.88rem;
   font-weight: 700;
   line-height: 1;
+  white-space: nowrap;
   transition: background 0.2s var(--ease);
 }
 
@@ -575,7 +609,7 @@ button {
   content: "";
   position: absolute;
   top: -280px;
-  right: -160px;
+  inset-inline-end: -160px;
   width: 760px;
   height: 760px;
   border-radius: 50%;
@@ -587,7 +621,7 @@ button {
   content: "";
   position: absolute;
   bottom: -420px;
-  left: -240px;
+  inset-inline-start: -240px;
   width: 720px;
   height: 720px;
   border-radius: 50%;
@@ -754,15 +788,15 @@ button {
   align-items: baseline;
   gap: 0.7rem;
   padding: 1.3rem 1.25rem;
-  border-left: 1px solid rgba(255, 255, 255, 0.07);
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.07);
   color: rgba(255, 255, 255, 0.82);
   font-size: 0.9rem;
   font-weight: 600;
 }
 
 .capability-item:first-child {
-  border-left: 0;
-  padding-left: 0;
+  border-inline-start: 0;
+  padding-inline-start: 0;
 }
 
 .cap-index {
@@ -797,7 +831,7 @@ button {
   content: "";
   position: absolute;
   top: 0;
-  left: 0;
+  inset-inline-start: 0;
   width: 100%;
   height: 2px;
   background: linear-gradient(90deg, var(--blue), rgba(22, 139, 255, 0));
@@ -873,7 +907,7 @@ button {
 }
 
 .compare-col + .compare-col {
-  border-left: 1px solid var(--line-dark);
+  border-inline-start: 1px solid var(--line-dark);
   background: rgba(22, 139, 255, 0.045);
 }
 
@@ -1041,7 +1075,7 @@ button {
 
 .offer-list li {
   position: relative;
-  padding-left: 1.35rem;
+  padding-inline-start: 1.35rem;
   color: var(--body);
   font-size: 0.9rem;
   line-height: 1.55;
@@ -1051,7 +1085,7 @@ button {
   content: "";
   position: absolute;
   top: 0.55em;
-  left: 0;
+  inset-inline-start: 0;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -1160,24 +1194,25 @@ button {
 
 .step {
   position: relative;
-  padding: 1.9rem 1.5rem 0 0;
-  border-right: 1px solid var(--card-border);
+  padding: 1.9rem 0 0;
+  padding-inline-end: 1.5rem;
+  border-inline-end: 1px solid var(--card-border);
 }
 
 .step + .step {
-  padding-left: 1.5rem;
+  padding-inline-start: 1.5rem;
 }
 
 .step:last-child {
-  padding-right: 0;
-  border-right: 0;
+  padding-inline-end: 0;
+  border-inline-end: 0;
 }
 
 .step::before {
   content: "";
   position: absolute;
   top: -4px;
-  left: 0;
+  inset-inline-start: 0;
   width: 7px;
   height: 7px;
   border-radius: 50%;
@@ -1186,7 +1221,7 @@ button {
 }
 
 .step + .step::before {
-  left: 1.5rem;
+  inset-inline-start: 1.5rem;
 }
 
 .step-num {
@@ -1306,7 +1341,7 @@ button {
 .cta-panel::after {
   content: "";
   position: absolute;
-  right: -110px;
+  inset-inline-end: -110px;
   bottom: -200px;
   width: 360px;
   height: 360px;
@@ -1446,7 +1481,7 @@ button {
   content: "";
   position: absolute;
   top: -280px;
-  right: -180px;
+  inset-inline-end: -180px;
   width: 720px;
   height: 720px;
   border-radius: 50%;
@@ -1586,8 +1621,11 @@ button {
 .offer-bestfor {
   margin-top: 1.25rem;
   padding: 0.95rem 1.1rem;
-  border-left: 2px solid var(--blue);
-  border-radius: 0 10px 10px 0;
+  border-inline-start: 2px solid var(--blue);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 10px;
+  border-end-end-radius: 10px;
   background: rgba(22, 139, 255, 0.055);
   color: var(--body);
   font-size: 0.93rem;
@@ -1686,7 +1724,7 @@ button {
 
 .scope-list li {
   position: relative;
-  padding-left: 1.35rem;
+  padding-inline-start: 1.35rem;
   color: var(--body);
   font-size: 0.92rem;
   line-height: 1.6;
@@ -1696,7 +1734,7 @@ button {
   content: "";
   position: absolute;
   top: 0.56em;
-  left: 0;
+  inset-inline-start: 0;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -1712,8 +1750,11 @@ button {
   margin-bottom: clamp(2rem, 4vw, 2.8rem);
   padding: 1rem 1.15rem;
   border: 1px solid rgba(22, 139, 255, 0.28);
-  border-left: 3px solid var(--blue);
-  border-radius: 0 12px 12px 0;
+  border-inline-start: 3px solid var(--blue);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 12px;
+  border-end-end-radius: 12px;
   background: rgba(22, 139, 255, 0.07);
   color: var(--ink-soft);
   font-size: 0.92rem;
@@ -1879,8 +1920,11 @@ button {
 .about-quote {
   margin: 2rem 0 0;
   padding: 1.25rem 1.35rem;
-  border-left: 2px solid var(--blue);
-  border-radius: 0 12px 12px 0;
+  border-inline-start: 2px solid var(--blue);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 12px;
+  border-end-end-radius: 12px;
   background: var(--card-bg);
   color: var(--body);
   font-family: var(--font-display);
@@ -1975,7 +2019,7 @@ button {
 
 .contact-list li {
   position: relative;
-  padding-left: 1.45rem;
+  padding-inline-start: 1.45rem;
   color: var(--body);
   font-size: 0.95rem;
   line-height: 1.62;
@@ -1985,7 +2029,7 @@ button {
   content: "";
   position: absolute;
   top: 0.58em;
-  left: 0;
+  inset-inline-start: 0;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -2035,7 +2079,7 @@ button {
 }
 
 .field .optional {
-  margin-left: 0.35rem;
+  margin-inline-start: 0.35rem;
   color: var(--muted);
   font-weight: 500;
 }
@@ -2159,14 +2203,14 @@ button {
 
 .legal li {
   position: relative;
-  padding-left: 1.35rem;
+  padding-inline-start: 1.35rem;
 }
 
 .legal li::before {
   content: "";
   position: absolute;
   top: 0.68em;
-  left: 0;
+  inset-inline-start: 0;
   width: 5px;
   height: 5px;
   border-radius: 50%;
@@ -2219,6 +2263,23 @@ button {
 
 .not-found .page-hero-actions {
   margin-top: 1.9rem;
+}
+
+.not-found .not-found-ar {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  direction: rtl;
+  text-align: right;
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.not-found-ar a {
+  color: var(--blue-soft);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 /* ---------- Refinements ---------- */
@@ -2298,8 +2359,7 @@ button {
   .site-nav {
     position: fixed;
     top: 76px;
-    right: 0;
-    left: 0;
+    inset-inline: 0;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -2323,7 +2383,7 @@ button {
     transform: none;
   }
 
-  .site-nav a:not(.nav-cta) {
+  .site-nav a:not(.nav-cta):not(.lang-switch) {
     padding: 0.95rem 0.25rem;
     border-bottom: 1px solid rgba(255, 255, 255, 0.07);
     border-radius: 0;
@@ -2336,6 +2396,13 @@ button {
 
   .site-nav a[aria-current="page"] {
     color: var(--blue-soft);
+  }
+
+  .site-nav .lang-switch {
+    align-self: flex-start;
+    margin: 0.9rem 0 0;
+    padding: 0.72rem 0.95rem;
+    font-size: 0.86rem;
   }
 
   .site-nav .nav-cta {
@@ -2400,15 +2467,15 @@ button {
   }
 
   .step:nth-child(2) {
-    border-right: 0;
+    border-inline-end: 0;
   }
 
   .step:nth-child(3) {
-    padding-left: 0;
+    padding-inline-start: 0;
   }
 
   .step:nth-child(3)::before {
-    left: 0;
+    inset-inline-start: 0;
   }
 
   .cta-panel {
@@ -2437,7 +2504,7 @@ button {
   }
 
   .capability-item {
-    border-left: 0;
+    border-inline-start: 0;
     border-top: 1px solid rgba(255, 255, 255, 0.07);
     padding: 1rem 0.5rem;
   }
@@ -2447,12 +2514,12 @@ button {
   }
 
   .capability-item:nth-child(even) {
-    padding-left: 1rem;
-    border-left: 1px solid rgba(255, 255, 255, 0.07);
+    padding-inline-start: 1rem;
+    border-inline-start: 1px solid rgba(255, 255, 255, 0.07);
   }
 
   .capability-item:nth-child(odd) {
-    padding-left: 0;
+    padding-inline-start: 0;
   }
 
   .compare-cols {
@@ -2461,7 +2528,7 @@ button {
 
   .compare-col + .compare-col {
     border-top: 1px solid var(--line-dark);
-    border-left: 0;
+    border-inline-start: 0;
   }
 
   .footer-grid {
@@ -2523,15 +2590,15 @@ button {
     grid-template-columns: 1fr;
     gap: 0;
     border-top: 0;
-    border-left: 1px solid var(--card-border);
-    margin-left: 0.35rem;
-    padding-left: 1.5rem;
+    border-inline-start: 1px solid var(--card-border);
+    margin-inline-start: 0.35rem;
+    padding-inline-start: 1.5rem;
   }
 
   .step,
   .step + .step {
     padding: 0 0 2rem;
-    border-right: 0;
+    border-inline-end: 0;
   }
 
   .step:last-child {
@@ -2542,7 +2609,7 @@ button {
   .step + .step::before,
   .step:nth-child(3)::before {
     top: 0.22rem;
-    left: -1.94rem;
+    inset-inline-start: -1.94rem;
   }
 
   .trust-list {
