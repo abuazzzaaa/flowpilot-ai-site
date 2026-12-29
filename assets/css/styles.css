@@ -1440,7 +1440,8 @@ button {
   margin-top: 0.45rem;
 }
 
-.footer-col .footer-mail {
+.footer-col .footer-mail,
+.footer-col .footer-wa {
   display: inline-block;
   margin-bottom: 0.55rem;
   color: #fff;
@@ -1977,6 +1978,18 @@ button {
   margin-top: 1rem;
   font-size: 1rem;
   line-height: 1.7;
+}
+
+.contact-direct-group {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+  margin: 1.7rem 0 2rem;
+}
+
+.contact-direct-group .contact-direct {
+  margin: 0;
+  max-width: 100%;
 }
 
 .contact-direct {
